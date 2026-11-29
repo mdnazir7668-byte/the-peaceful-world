@@ -182,8 +182,12 @@ img.promo-illustration.promo-photo {
 .tpw-wa-admin b { display: block; font-size: 15px; line-height: 1.35; }
 .tpw-wa-admin small { display: block; margin-top: 2px; color: #e4f7ea; font-size: 11px; }
 .tpw-wa-admin .tpw-wa-arrow { margin-left: auto; font-size: 20px; opacity: .85; }
+/* Raised clear of the "Powered by Netlify" badge, which Netlify
+   injects at the bottom-right corner of the live site and cannot
+   be hidden from inside the app — the button now sits fully above
+   it with open space underneath (88px desktop / 96px phones). */
 .tpw-wa-float {
-  position: fixed; z-index: 60; right: 16px; bottom: 16px;
+  position: fixed; z-index: 60; right: 16px; bottom: 88px;
   display: inline-flex; align-items: center; gap: 8px;
   border-radius: 999px; padding: 12px 17px;
   color: #fff; background: #1da851;
@@ -259,7 +263,7 @@ img.promo-illustration.promo-photo {
   .tpw-daily-cell b { font-size: 18px; }
   #tpw-dock { left: 10px; bottom: 10px; right: 86px; }
   .tpw-tool { padding: 8px 10px; font-size: 11px; }
-  .tpw-wa-float { bottom: 74px; }
+  .tpw-wa-float { bottom: 96px; }
 }
 
 @media print {
@@ -423,7 +427,7 @@ td { color: #161d19; font-size: 10.5px; }
 /* Portal: keep the floating WhatsApp button from covering the
    footer links, and hide the tools dock while the mobile drawer
    menu is open so it cannot cover the drawer's sign-out row. */
-.member-portal { padding-bottom: 84px; }
+.member-portal { padding-bottom: 152px; }
 body:has(.sidebar-open) #tpw-dock { display: none; }
 
 /* ============================================================
